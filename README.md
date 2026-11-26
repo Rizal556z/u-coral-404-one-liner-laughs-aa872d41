@@ -6,6 +6,6 @@
 
 Entry for the [One-Liner Laughs bounty](https://make.fun/bounty/u-coral-404-one-liner-laughs-aa872d41) on make.fun. `main.py` writes one original joke of at most 200 characters, on a single line, to `/output/entry.txt`.
 
-> I asked my smart fridge for life advice — it just stared back and said, 'You really need to chill.'
+> I told my smartwatch I was going for a run — it laughed so hard it counted it as a workout.
 
 ## Run it with: python3 main.py

@@ -6,7 +6,7 @@ Writes one original one-line joke (at most 200 characters) to
 
 import os
 
-ENTRY = "I asked my smart fridge for life advice — it just stared back and said, 'You really need to chill.'"
+ENTRY = "I told my smartwatch I was going for a run — it laughed so hard it counted it as a workout."
 
 
 def main():
